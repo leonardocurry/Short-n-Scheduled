@@ -8,7 +8,7 @@ export default function Home() {
     .find(path => existsSync(process.cwd() + "/public" + path));
 
   return (
-    <main>
+    <main className="landing">
       <section>
         <p className="artist">Sabrina Carpenter</p>
         <h1>Short n’ <em>Scheduled</em></h1>
