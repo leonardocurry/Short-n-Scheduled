@@ -1,0 +1,41 @@
+.article {
+  max-width: 58rem;
+  margin: auto;
+  padding: clamp(3rem, 7cqw, 7rem) 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.label {
+  margin: 0;
+  font-size: .875rem;
+  font-weight: 550;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+}
+
+.article h1 {
+  margin: 1.25rem 0;
+  font: 500 clamp(2.5rem, 6cqw, 5.5rem)/1.08 "Bodoni Moda", serif;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.byline {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.6;
+}
+
+.story {
+  max-width: 64ch;
+  margin: clamp(2rem, 4cqw, 4rem) auto 0;
+  border-top: 1px solid;
+  padding-top: 1.5em;
+  font-size: clamp(1.0625rem, 1.5cqw, 1.25rem);
+  line-height: 1.75;
+  text-align: left;
+}
+
+.story p { margin: 0; }
+.story p + p { margin-top: 1.25em; }
