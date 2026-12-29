@@ -1,10 +1,12 @@
+import Link from "next/link";
+
 export default function Navbar() {
   return (
     <header>
-      <strong>Short n’ Scheduled</strong>
+      <strong><Link href="/">Short n’ Scheduled</Link></strong>
       <nav aria-label="Main">
-        <button disabled>Events</button>
-        <button disabled>News</button>
+        <Link href="/events">Events</Link>
+        <Link href="/news">News</Link>
       </nav>
     </header>
   );

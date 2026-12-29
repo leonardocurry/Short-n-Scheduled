@@ -21,12 +21,10 @@ strong {
   letter-spacing: -.065em;
 }
 nav { gap: 4cqw; }
-button {
-  background: none;
-  color: black;
-  opacity: 1;
-  border: none;
-  padding: 0;
+a { color: inherit; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a, section a {
+  display: inline-block;
   font: 400 max(15px, 1.85cqw) "Inter Variable", sans-serif;
   letter-spacing: -.035em;
 }
@@ -45,7 +43,7 @@ h1 {
   letter-spacing: -.085em;
 }
 em { display: block; font-weight: 600; font-size: .9em; }
-section button {
+section a {
   margin-top: 3cqw;
   padding: .6em 1.45em;
   background: black;
@@ -66,13 +64,13 @@ footer { height: 6.6cqw; border-top: 2px solid; }
   header { padding: 5cqw 0; }
   strong { font-size: 5.7cqw; }
   nav { gap: 3cqw; }
-  nav button { font-size: 4cqw; }
+  nav a { font-size: 4cqw; }
   main { flex-direction: column; align-items: stretch; padding: 10cqw 0 6cqw; gap: 9cqw; }
   section { padding: 0; }
   .artist { font-size: 3.6cqw; }
   h1 { font-size: 23cqw; margin: 5cqw 0 6cqw; }
   p { font-size: 4.7cqw; }
-  section button { font-size: 4.4cqw; margin-top: 6cqw; }
+  section a { font-size: 4.4cqw; margin-top: 6cqw; }
   .photo { width: 100%; }
   footer { height: 12cqw; }
 }
